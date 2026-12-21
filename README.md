@@ -7,7 +7,6 @@ veredicto **justo en las frecuencias que coordinaste en SoundBase**.
 *RF lab tool for wireless mic / IEM crews: antennas, cables, filters and antenna
 distribution, judged at your SoundBase-coordinated frequencies.*
 
-![VectorLab · RF Solutions](doc/captura.png)
 
 ## Qué hace / what it does
 
@@ -17,6 +16,17 @@ distribution, judged at your SoundBase-coordinated frequencies.*
 - **SoundBase:** carga tus frecuencias coordinadas por la Live Report API, o usa el preajuste UHF 470–700 MHz.
 - **Calibración guiada** OPEN/SHORT/LOAD/THRU, con calibraciones guardadas e importar/exportar.
 - **Informe** imprimible y exportación Touchstone (.s1p/.s2p), CSV y PNG.
+
+## Pantallas / screens
+
+### Antena / antenna
+![Antena — ROE, LogMag, R/X y Smith](doc/antena.png)
+
+### Cable
+![Cable — pérdida S21](doc/cable.png)
+
+### Filtro y distribución / filter & distribution
+![Filtro — banda de paso](doc/filtro.png)
 
 ## VNA compatibles / supported VNAs
 
