@@ -7,6 +7,8 @@ veredicto **justo en las frecuencias que coordinaste en SoundBase**.
 *RF lab tool for wireless mic / IEM crews: antennas, cables, filters and antenna
 distribution, judged at your SoundBase-coordinated frequencies.*
 
+![VectorLab · RF Solutions](doc/captura.png)
+
 ## Qué hace / what it does
 
 - **Antena:** ROE, LogMag, R/X y carta de Smith superpuestas, ancho de banda 2:1 y consejo de alargar o acortar.
