@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="doc/logo-light.png">
+    <img alt="RF Solutions" src="doc/logo-dark.png" width="260">
+  </picture>
+</p>
+
 # VectorLab · RF Solutions
 
 Herramienta de laboratorio RF para equipos de **micrófonos inalámbricos e IEM**.
